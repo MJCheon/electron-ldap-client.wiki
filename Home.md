@@ -1,6 +1,18 @@
 Welcome to the electron-ldap-client wiki!
 
 # FAQ
+ - Shortcut List
+   ```
+   in 'Edit Attribute'
+   Save : Ctrl+S (win) / Command+S (mac)
+   
+   in 'Main Page'
+    - Save
+      Ctrl+S (win) / Command+S (mac)
+   
+    - Refresh LDAP Entry
+      F5 (win) / Command+R (mac)
+   ```
  - Adding Attributes
    ```
    key=value form
