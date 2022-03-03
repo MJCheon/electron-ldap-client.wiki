@@ -1,23 +1,23 @@
 Welcome to the electron-ldap-client wiki!
 
 # FAQ
- - Shortcut List
+## Shortcut List
    ```
-   in 'Edit Attribute'
-    - Save (Not apply LDAP Server)
+   __in 'Edit Attribute'__
+    - **Save** (Not apply LDAP Server)
       Ctrl+S (win)
       Command+S (mac)
    
-   in 'Main Page'
-    - Save (Apply LDAP Server)
+   _**in 'Main Page'**_
+    - **Save** (Apply LDAP Server)
       Ctrl+S (win)
       Command+S (mac)
    
-    - Refresh LDAP Entry
+    - **Refresh** LDAP Entry
       F5 (win)
       Command+R (mac)
    ```
- - Adding Attributes
+## Adding Attributes
    ```
    key=value form
 
@@ -27,7 +27,7 @@ Welcome to the electron-ldap-client wiki!
    Click 'Save'!
    ```
 
- - Modify Attributes
+## Modify Attributes
    ```
    ex) oldEncryptPassword #userPassword
    -> Modify to 'crypt:newPlainPassword'
