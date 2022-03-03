@@ -1,6 +1,7 @@
 Welcome to the electron-ldap-client wiki!
 
 # FAQ
+
 ## Shortcut List
 _**in 'Edit Attribute'**_
   - **Save** (Not apply LDAP Server)
@@ -19,6 +20,7 @@ _**in 'Main Page'**_
     F5 (win)
     Command+R (mac)
     ```
+
 ## Adding Attributes
    ```
    key=value form
@@ -27,7 +29,8 @@ _**in 'Main Page'**_
    ex) userPassword=crypt:yourPasssword
    ```
    
-   _**'Click'**_ Save! 
+   Click _**'Save'**_ Button!
+
 ## Modify Attributes
    ```
    ex) oldEncryptPassword #userPassword
@@ -36,10 +39,11 @@ _**in 'Main Page'**_
 
    ex) test@test.com #email
    -> Modify to 'test1@test2.com'
-
-   Click 'Save'!
    ```
- - Possible userPassword Algorithm
+
+   Click _**'Save'**_ Button
+
+### Possible userPassword Algorithm
    - ssha
    - smd5
    - sha
