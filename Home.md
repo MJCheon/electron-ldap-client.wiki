@@ -2,12 +2,12 @@ Welcome to the electron-ldap-client wiki!
 
 # FAQ
 ## Shortcut List
-   ```
-   __in 'Edit Attribute'__
-    - **Save** (Not apply LDAP Server)
+_**in 'Edit Attribute'**_
+  - **Save** (Not apply LDAP Server)
+      ```
       Ctrl+S (win)
       Command+S (mac)
-   
+      ```
    _**in 'Main Page'**_
     - **Save** (Apply LDAP Server)
       Ctrl+S (win)
