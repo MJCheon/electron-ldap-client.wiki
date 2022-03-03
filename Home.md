@@ -14,20 +14,20 @@ _**in 'Main Page'**_
     Ctrl+S (win)
     Command+S (mac)
     ```
-    - **Refresh** LDAP Entry
-      F5 (win)
-      Command+R (mac)
-   ```
+  - **Refresh LDAP Entry**
+    ```
+    F5 (win)
+    Command+R (mac)
+    ```
 ## Adding Attributes
    ```
    key=value form
 
    ex) givenName=yourName
    ex) userPassword=crypt:yourPasssword
-
-   Click 'Save'!
    ```
-
+   
+   _**'Click'**_ Save! 
 ## Modify Attributes
    ```
    ex) oldEncryptPassword #userPassword
