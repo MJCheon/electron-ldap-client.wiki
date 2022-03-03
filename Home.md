@@ -4,10 +4,11 @@ Welcome to the electron-ldap-client wiki!
  - Shortcut List
    ```
    in 'Edit Attribute'
-   Save : Ctrl+S (win) / Command+S (mac)
+    - Save (Not apply LDAP Server)
+      Ctrl+S (win) / Command+S (mac)
    
    in 'Main Page'
-    - Save
+    - Save (Apply LDAP Server)
       Ctrl+S (win) / Command+S (mac)
    
     - Refresh LDAP Entry
